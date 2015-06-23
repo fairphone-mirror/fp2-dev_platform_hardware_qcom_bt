@@ -84,6 +84,8 @@ endif
 
 #include $(LOCAL_PATH)/vnd_buildcfg.mk
 
+ifneq ($(PROPRIETARY_BLOBS_EXIST),true)
 include $(BUILD_SHARED_LIBRARY)
+endif
 
 endif # BOARD_HAVE_BLUETOOTH_QCOM
